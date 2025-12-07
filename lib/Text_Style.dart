@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class Text_Style extends StatelessWidget{
-  const Text_Style({super.key});
+  const Text_Style({super.key, });
 
   @override
   Widget build(context) {

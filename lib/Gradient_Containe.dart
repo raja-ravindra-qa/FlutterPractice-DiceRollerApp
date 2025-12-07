@@ -1,9 +1,11 @@
-import 'package:first_app/Text_Style.dart';
+
+import 'package:first_app/Dice_Roll.dart';
 import 'package:flutter/material.dart';
 
-class Gradient_Container extends StatelessWidget {
-  const Gradient_Container(this.color1, this.color2, {super.key});
+class GradientContainer extends StatelessWidget {
+  const GradientContainer(this.color1, this.color2, {super.key});
 
+  diceroll() {}
   final color1;
   final color2;
   @override
@@ -16,7 +18,9 @@ class Gradient_Container extends StatelessWidget {
           colors: [color1, color2],
         ),
       ),
-      child: Center(child: Text_Style()),
+      child: Center(
+        child: DiceRoll()
+      ),
     );
   }
 }

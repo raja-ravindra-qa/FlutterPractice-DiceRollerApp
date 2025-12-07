@@ -5,8 +5,8 @@ void main() {
   runApp(
     MaterialApp(
       home: Scaffold(
-        body: Gradient_Container(
-          Color.fromARGB(255, 5, 2, 133),
+        body: GradientContainer(
+          Color.fromRGBO(5, 2, 133, 1),
           Color.fromARGB(176, 38, 0, 255),
         ),
       ),
