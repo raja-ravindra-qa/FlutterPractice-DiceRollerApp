@@ -7,7 +7,7 @@ void main() {
       home: Scaffold(
         body: GradientContainer(
           Color.fromRGBO(5, 2, 133, 1),
-          Color.fromARGB(176, 38, 0, 255),
+          Color.fromARGB(230, 2, 0, 14),
         ),
       ),
     ),

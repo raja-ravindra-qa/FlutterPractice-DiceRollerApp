@@ -13,7 +13,7 @@ class DiceRoll extends StatefulWidget{
 }
 
 class _DiceRollState extends State<DiceRoll>{
-var rollStateId=1;
+var rollStateId=randomizer.nextInt(6)+1;
 void diceroll(){
   setState(() {
    rollStateId=randomizer.nextInt(6)+1;
@@ -26,7 +26,7 @@ void diceroll(){
   return Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Image.asset('assets/images/dice-images/dice-$rollStateId.png', width: 200),
+            Image.asset('assets/images/dice-images/dice-$rollStateId.png', width: 50),
             SizedBox(height: 20),
 
             TextButton(
